@@ -1,0 +1,30 @@
+timestamp,host,process,message,iso_score,iso_label,ae_error,ae_label
+Jan 12 10:21:03,kali,sshd[1234],Accepted password for rahul from 192.168.1.5 port 54432 ssh2,-0.04550694420827284,1,0.008478233687093347,0
+Jan 12 10:22:10,kali,sshd[1250],Failed password for invalid user admin from 185.12.44.22 port 35321 ssh2,-0.042096621228159825,1,0.009116818854040233,0
+Jan 12 10:22:15,kali,sshd[1250],Failed password for invalid user test from 185.12.44.22 port 35321 ssh2,-0.045984469015462326,1,0.0090648929362938,0
+Jan 12 10:22:18,kali,sshd[1250],Failed password for invalid user guest from 185.12.44.22 port 35321 ssh2,-0.04272557881833189,1,0.009198330330505452,0
+Jan 12 10:23:01,kali,sshd[1280],Invalid user oracle from 91.142.76.33 port 40444 ssh2,-0.02394418574779611,1,0.008976940393218126,0
+Jan 12 10:24:30,kali,sudo[1322],rahul : TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt update,0.031087760044070212,-1,0.009061748389424423,0
+Jan 12 10:25:15,kali,sshd[1422],Failed password for root from 77.12.23.9 port 52212 ssh2,-0.04443723275715278,1,0.009251726309830047,0
+Jan 12 10:25:18,kali,sshd[1422],Failed password for root from 77.12.23.9 port 52212 ssh2,-0.04443723275715278,1,0.009251726309830047,0
+Jan 12 10:27:44,kali,sshd[1500],Connection closed by authenticating user rahul 192.168.1.5 port 54432 [preauth],0.011963406573755442,-1,0.009180220140272095,0
+Jan 12 10:28:12,kali,sshd[1555],Accepted publickey for rahul from 192.168.1.5 port 54433 ssh2,-0.034949963151536534,1,0.008545717769371292,0
+Jan 12 10:29:01,kali,systemd[1],Started Daily apt download activities.,-0.023899593097732763,1,0.010594202212449713,1
+Jan 12 10:29:55,kali,sshd[1600],Failed password for unknown user ftp from 156.89.12.77 port 60511 ssh2,-0.0007820517587629472,1,0.009371565335252697,0
+Jan 12 10:32:18,kali,sshd[1622],Failed password for invalid user admin from 103.22.91.10 port 48592 ssh2,-0.04145753525832474,1,0.00878360648884804,0
+Jan 12 10:32:22,kali,sshd[1622],Failed password for invalid user admin from 103.22.91.10 port 48592 ssh2,-0.04145753525832474,1,0.00878360648884804,0
+Jan 12 10:33:40,kali,sudo[1701],pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=pts/0 ruser=rahul rhost=  user=rahul,0.04771409006959315,-1,0.008579143415109841,0
+Jan 12 10:33:41,kali,sudo[1701],rahul : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt upgrade,0.037341997272055893,-1,0.008926068432103874,0
+Jan 12 10:34:22,kali,sshd[1780],Accepted password for rahul from 192.168.1.7 port 55211 ssh2,-0.03502955178735345,1,0.00853237155081105,0
+Jan 12 10:35:12,kali,sshd[1801],Failed password for root from 45.12.55.102 port 60121 ssh2,-0.04101349838322238,1,0.008998436059771492,0
+Jan 12 10:35:14,kali,sshd[1801],Failed password for root from 45.12.55.102 port 60121 ssh2,-0.04101349838322238,1,0.008998436059771492,0
+Jan 12 10:36:45,kali,sshd[1822],Invalid user ubuntu from 34.91.22.3 port 42312 ssh2,-0.0320698559377503,1,0.009639475250371348,0
+Jan 12 10:37:02,kali,sshd[1823],Received disconnect from 34.91.22.3 port 42312:11: disconnected by user,0.00019551293969072292,-1,0.00936570308386991,0
+Jan 12 10:37:06,kali,sshd[1823],Disconnected from user ubuntu 34.91.22.3 port 42312,-0.021589910585238015,1,0.009750553207435049,0
+Jan 12 10:38:01,kali,systemd[1],Finished Daily apt upgrade and clean activities.,-0.00789206760558192,1,0.010433596402169933,0
+Jan 12 10:40:22,kali,sshd[1901],Failed password for invalid user test1 from 185.19.88.10 port 39912 ssh2,-0.021134302254635695,1,0.008666915898478848,0
+Jan 12 10:41:55,kali,sshd[1955],Failed password for root from 77.12.23.9 port 52213 ssh2,-0.04238195056566779,1,0.00937605031789334,0
+Jan 12 10:42:12,kali,sshd[1955],Failed password for root from 77.12.23.9 port 52213 ssh2,-0.04238195056566779,1,0.00937605031789334,0
+Jan 12 10:43:33,kali,sshd[2001],Accepted password for rahul from 192.168.1.10 port 60011 ssh2,-0.030679628972855977,1,0.00836313402131048,0
+Jan 12 10:44:02,kali,sshd[2055],Failed password for unknown user mysql from 190.88.12.55 port 54022 ssh2,-0.0017794910061192382,1,0.009568314700072399,0
+Jan 12 10:45:12,kali,sshd[2100],Invalid user ftp from 188.33.17.200 port 33122 ssh2,-0.012681770116608482,1,0.013293374369219468,1

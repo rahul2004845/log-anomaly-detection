@@ -1,0 +1,2 @@
+timestamp,host,process,message,anomaly_score,anomaly_label
+Jan 12 10:33:40,kali,sudo[1701],pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=pts/0 ruser=rahul rhost=  user=rahul,0.0027424168214842948,-1

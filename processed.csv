@@ -1,0 +1,30 @@
+timestamp,host,process,message
+Jan 12 10:21:03,kali,sshd[1234],Accepted password for rahul from 192.168.1.5 port 54432 ssh2
+Jan 12 10:22:10,kali,sshd[1250],Failed password for invalid user admin from 185.12.44.22 port 35321 ssh2
+Jan 12 10:22:15,kali,sshd[1250],Failed password for invalid user test from 185.12.44.22 port 35321 ssh2
+Jan 12 10:22:18,kali,sshd[1250],Failed password for invalid user guest from 185.12.44.22 port 35321 ssh2
+Jan 12 10:23:01,kali,sshd[1280],Invalid user oracle from 91.142.76.33 port 40444 ssh2
+Jan 12 10:24:30,kali,sudo[1322],rahul : TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt update
+Jan 12 10:25:15,kali,sshd[1422],Failed password for root from 77.12.23.9 port 52212 ssh2
+Jan 12 10:25:18,kali,sshd[1422],Failed password for root from 77.12.23.9 port 52212 ssh2
+Jan 12 10:27:44,kali,sshd[1500],Connection closed by authenticating user rahul 192.168.1.5 port 54432 [preauth]
+Jan 12 10:28:12,kali,sshd[1555],Accepted publickey for rahul from 192.168.1.5 port 54433 ssh2
+Jan 12 10:29:01,kali,systemd[1],Started Daily apt download activities.
+Jan 12 10:29:55,kali,sshd[1600],Failed password for unknown user ftp from 156.89.12.77 port 60511 ssh2
+Jan 12 10:32:18,kali,sshd[1622],Failed password for invalid user admin from 103.22.91.10 port 48592 ssh2
+Jan 12 10:32:22,kali,sshd[1622],Failed password for invalid user admin from 103.22.91.10 port 48592 ssh2
+Jan 12 10:33:40,kali,sudo[1701],pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=pts/0 ruser=rahul rhost=  user=rahul
+Jan 12 10:33:41,kali,sudo[1701],rahul : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Jan 12 10:34:22,kali,sshd[1780],Accepted password for rahul from 192.168.1.7 port 55211 ssh2
+Jan 12 10:35:12,kali,sshd[1801],Failed password for root from 45.12.55.102 port 60121 ssh2
+Jan 12 10:35:14,kali,sshd[1801],Failed password for root from 45.12.55.102 port 60121 ssh2
+Jan 12 10:36:45,kali,sshd[1822],Invalid user ubuntu from 34.91.22.3 port 42312 ssh2
+Jan 12 10:37:02,kali,sshd[1823],Received disconnect from 34.91.22.3 port 42312:11: disconnected by user
+Jan 12 10:37:06,kali,sshd[1823],Disconnected from user ubuntu 34.91.22.3 port 42312
+Jan 12 10:38:01,kali,systemd[1],Finished Daily apt upgrade and clean activities.
+Jan 12 10:40:22,kali,sshd[1901],Failed password for invalid user test1 from 185.19.88.10 port 39912 ssh2
+Jan 12 10:41:55,kali,sshd[1955],Failed password for root from 77.12.23.9 port 52213 ssh2
+Jan 12 10:42:12,kali,sshd[1955],Failed password for root from 77.12.23.9 port 52213 ssh2
+Jan 12 10:43:33,kali,sshd[2001],Accepted password for rahul from 192.168.1.10 port 60011 ssh2
+Jan 12 10:44:02,kali,sshd[2055],Failed password for unknown user mysql from 190.88.12.55 port 54022 ssh2
+Jan 12 10:45:12,kali,sshd[2100],Invalid user ftp from 188.33.17.200 port 33122 ssh2

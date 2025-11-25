@@ -1,0 +1,3 @@
+timestamp,host,process,message,anomaly_score,anomaly_label
+Jan 12 10:33:40,kali,sudo[1701],pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=pts/0 ruser=rahul rhost=  user=rahul,0.0027424168214842948,-1
+Jan 12 10:33:41,kali,sudo[1701],rahul : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt upgrade,-0.0005223651088541725,1

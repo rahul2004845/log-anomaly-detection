@@ -1,0 +1,6 @@
+timestamp,host,process,message,iso_score,iso_label,ae_error,ae_label
+Jan 12 10:24:30,kali,sudo[1322],rahul : TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt update,0.031087760044070212,-1,0.009061748389424423,0
+Jan 12 10:27:44,kali,sshd[1500],Connection closed by authenticating user rahul 192.168.1.5 port 54432 [preauth],0.011963406573755442,-1,0.009180220140272095,0
+Jan 12 10:33:40,kali,sudo[1701],pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=pts/0 ruser=rahul rhost=  user=rahul,0.04771409006959315,-1,0.008579143415109841,0
+Jan 12 10:33:41,kali,sudo[1701],rahul : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/rahul ; USER=root ; COMMAND=/usr/bin/apt upgrade,0.037341997272055893,-1,0.008926068432103874,0
+Jan 12 10:37:02,kali,sshd[1823],Received disconnect from 34.91.22.3 port 42312:11: disconnected by user,0.00019551293969072292,-1,0.00936570308386991,0
